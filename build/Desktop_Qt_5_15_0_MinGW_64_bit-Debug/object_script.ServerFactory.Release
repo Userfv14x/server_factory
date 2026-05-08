@@ -1,0 +1,10 @@
+release/main.o
+release/packateworker.o
+release/serverworker.o
+release/sessionfactory.o
+release/socketfactory.o
+release/socketworker.o
+release/moc_packateworker.o
+release/moc_serverworker.o
+release/moc_sessionfactory.o
+release/moc_socketworker.o

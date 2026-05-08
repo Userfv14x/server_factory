@@ -1,0 +1,10 @@
+debug/main.o
+debug/packateworker.o
+debug/serverworker.o
+debug/sessionfactory.o
+debug/socketfactory.o
+debug/socketworker.o
+debug/moc_packateworker.o
+debug/moc_serverworker.o
+debug/moc_sessionfactory.o
+debug/moc_socketworker.o
